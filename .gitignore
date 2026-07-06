@@ -1,0 +1,10 @@
+.models/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+fwtag_results_latest.*
+fwtag_content_results_latest.*

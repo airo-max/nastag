@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers
+pillow
+pandas
+tqdm
+pyyaml
+imagehash

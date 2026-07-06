@@ -1,0 +1,688 @@
+tags:
+  # Subject / product
+  - id: realistic_doll
+    category: subject
+    name: 仿真人偶
+    prompts: ["realistic doll", "lifelike doll product", "silicone realistic doll"]
+  - id: female_figure
+    category: subject
+    name: 女性形象
+    prompts: ["female figure", "woman portrait photo", "female doll model"]
+  - id: full_doll
+    category: product_type
+    name: 整体人偶
+    prompts: ["full body doll product", "complete doll product"]
+  - id: torso
+    category: product_type
+    name: Torso 半身
+    prompts: ["torso product photo", "doll torso product"]
+  - id: head_only
+    category: product_type
+    name: 头部单品
+    prompts: ["doll head product", "realistic doll head"]
+  - id: body_only
+    category: product_type
+    name: 身体单品
+    prompts: ["doll body product", "body only product photo"]
+
+  # Material / skin
+  - id: silicone_material
+    category: material
+    name: 硅胶材质
+    prompts: ["silicone material product", "silicone doll material"]
+  - id: tpe_material
+    category: material
+    name: TPE 材质
+    prompts: ["tpe material product", "soft tpe doll material"]
+  - id: soft_skin_texture
+    category: material
+    name: 柔软肤感
+    prompts: ["soft skin texture", "soft realistic skin material"]
+  - id: real_skin_texture
+    category: material
+    name: 仿真皮纹
+    prompts: ["real skin texture", "realistic skin pores texture"]
+  - id: skin_white
+    category: skin
+    name: 白皙肤色
+    prompts: ["pale skin", "white skin tone", "fair skin tone"]
+  - id: skin_tan
+    category: skin
+    name: 小麦肤色
+    prompts: ["tan skin", "tanned skin tone"]
+  - id: skin_dark
+    category: skin
+    name: 深色肤色
+    prompts: ["dark skin tone", "brown skin tone"]
+  - id: skin_pink
+    category: skin
+    name: 粉调肤色
+    prompts: ["pinkish skin tone", "rosy skin tone"]
+
+  # Hair
+  - id: hair_black
+    category: hair
+    name: 黑发
+    prompts: ["black hair", "person with black hair"]
+  - id: hair_brown
+    category: hair
+    name: 棕发
+    prompts: ["brown hair", "person with brown hair"]
+  - id: hair_blonde
+    category: hair
+    name: 金发
+    prompts: ["blonde hair", "person with blonde hair"]
+  - id: hair_red
+    category: hair
+    name: 红发
+    prompts: ["red hair", "person with red hair"]
+  - id: hair_pink
+    category: hair
+    name: 粉色头发
+    prompts: ["pink hair", "person with pink hair"]
+  - id: hair_silver
+    category: hair
+    name: 银白发
+    prompts: ["silver hair", "white hair", "gray hair"]
+  - id: hair_blue
+    category: hair
+    name: 蓝色头发
+    prompts: ["blue hair", "person with blue hair"]
+  - id: hair_long
+    category: hair
+    name: 长发
+    prompts: ["long hair", "person with long hair"]
+  - id: hair_short
+    category: hair
+    name: 短发
+    prompts: ["short hair", "person with short hair"]
+  - id: hair_medium
+    category: hair
+    name: 中长发
+    prompts: ["medium length hair", "shoulder length hair"]
+  - id: bangs
+    category: hair
+    name: 刘海
+    prompts: ["bangs hairstyle", "person with bangs"]
+  - id: straight_hair
+    category: hair
+    name: 直发
+    prompts: ["straight hair", "person with straight hair"]
+  - id: wavy_hair
+    category: hair
+    name: 卷发/波浪发
+    prompts: ["wavy hair", "curly hair"]
+  - id: twin_tails
+    category: hair
+    name: 双马尾
+    prompts: ["twin tails hairstyle", "pigtails hairstyle"]
+  - id: ponytail
+    category: hair
+    name: 马尾
+    prompts: ["ponytail hairstyle", "hair tied in a ponytail"]
+
+  # Face / expression
+  - id: eyes_blue
+    category: eyes
+    name: 蓝眼睛
+    prompts: ["blue eyes", "person with blue eyes"]
+  - id: eyes_green
+    category: eyes
+    name: 绿眼睛
+    prompts: ["green eyes", "person with green eyes"]
+  - id: eyes_brown
+    category: eyes
+    name: 棕色眼睛
+    prompts: ["brown eyes", "person with brown eyes"]
+  - id: eyes_dark
+    category: eyes
+    name: 深色眼睛
+    prompts: ["dark eyes", "black eyes"]
+  - id: eyelashes
+    category: face
+    name: 睫毛明显
+    prompts: ["long eyelashes", "prominent eyelashes"]
+  - id: lipstick
+    category: face
+    name: 口红
+    prompts: ["wearing lipstick", "red lips makeup"]
+  - id: makeup
+    category: face
+    name: 妆容
+    prompts: ["wearing makeup", "beauty makeup"]
+  - id: blush
+    category: face
+    name: 腮红
+    prompts: ["blush makeup", "rosy cheeks"]
+  - id: smile
+    category: expression
+    name: 微笑
+    prompts: ["smiling face", "gentle smile"]
+  - id: neutral_expression
+    category: expression
+    name: 自然表情
+    prompts: ["neutral expression", "calm face"]
+  - id: open_mouth
+    category: expression
+    name: 张嘴/开口
+    prompts: ["open mouth", "slightly open mouth"]
+  - id: tongue_out
+    category: expression
+    name: 吐舌
+    prompts: ["tongue out expression", "sticking out tongue"]
+
+  # Clothing type
+  - id: dress
+    category: clothing
+    name: 连衣裙
+    prompts: ["wearing a dress", "dress outfit"]
+  - id: skirt
+    category: clothing
+    name: 半身裙
+    prompts: ["wearing a skirt", "skirt outfit"]
+  - id: shirt
+    category: clothing
+    name: 衬衫
+    prompts: ["wearing a shirt", "shirt outfit"]
+  - id: blouse
+    category: clothing
+    name: 女式上衣
+    prompts: ["wearing a blouse", "blouse outfit"]
+  - id: sweater
+    category: clothing
+    name: 毛衣
+    prompts: ["wearing a sweater", "sweater outfit"]
+  - id: hoodie
+    category: clothing
+    name: 卫衣
+    prompts: ["wearing a hoodie", "hoodie outfit"]
+  - id: jacket
+    category: clothing
+    name: 外套
+    prompts: ["wearing a jacket", "jacket outfit"]
+  - id: jeans
+    category: clothing
+    name: 牛仔裤
+    prompts: ["wearing jeans", "blue jeans outfit"]
+  - id: shorts
+    category: clothing
+    name: 短裤
+    prompts: ["wearing shorts", "short pants outfit"]
+  - id: swimsuit
+    category: clothing
+    name: 泳装
+    prompts: ["wearing a swimsuit", "swimsuit outfit"]
+  - id: bikini
+    category: clothing
+    name: 比基尼
+    prompts: ["wearing a bikini", "bikini swimsuit"]
+  - id: lingerie
+    category: clothing
+    name: 内衣
+    prompts: ["wearing lingerie", "lingerie outfit"]
+  - id: bra
+    category: clothing
+    name: 文胸
+    prompts: ["wearing a bra", "bra lingerie"]
+  - id: panties
+    category: clothing
+    name: 内裤
+    prompts: ["wearing panties", "underwear bottoms"]
+  - id: stockings
+    category: clothing
+    name: 长筒袜
+    prompts: ["wearing stockings", "stockings outfit"]
+  - id: pantyhose
+    category: clothing
+    name: 连裤袜
+    prompts: ["wearing pantyhose", "tights outfit"]
+  - id: high_heels
+    category: clothing
+    name: 高跟鞋
+    prompts: ["wearing high heels", "high heel shoes"]
+  - id: boots
+    category: clothing
+    name: 靴子
+    prompts: ["wearing boots", "fashion boots"]
+  - id: sleeveless
+    category: clothing
+    name: 无袖
+    prompts: ["sleeveless outfit", "sleeveless dress"]
+  - id: long_sleeves
+    category: clothing
+    name: 长袖
+    prompts: ["long sleeve shirt", "long sleeve outfit"]
+  - id: crop_top
+    category: clothing
+    name: 短上衣
+    prompts: ["crop top", "short top outfit"]
+  - id: off_shoulder
+    category: clothing
+    name: 露肩
+    prompts: ["off shoulder outfit", "bare shoulders clothing"]
+
+  # Clothing color / pattern
+  - id: black_outfit
+    category: clothing_color
+    name: 黑色服装
+    prompts: ["black outfit", "wearing black clothes"]
+  - id: white_outfit
+    category: clothing_color
+    name: 白色服装
+    prompts: ["white outfit", "wearing white clothes"]
+  - id: red_outfit
+    category: clothing_color
+    name: 红色服装
+    prompts: ["red outfit", "wearing red clothes"]
+  - id: pink_outfit
+    category: clothing_color
+    name: 粉色服装
+    prompts: ["pink outfit", "wearing pink clothes"]
+  - id: blue_outfit
+    category: clothing_color
+    name: 蓝色服装
+    prompts: ["blue outfit", "wearing blue clothes"]
+  - id: green_outfit
+    category: clothing_color
+    name: 绿色服装
+    prompts: ["green outfit", "wearing green clothes"]
+  - id: yellow_outfit
+    category: clothing_color
+    name: 黄色服装
+    prompts: ["yellow outfit", "wearing yellow clothes"]
+  - id: purple_outfit
+    category: clothing_color
+    name: 紫色服装
+    prompts: ["purple outfit", "wearing purple clothes"]
+  - id: plaid_pattern
+    category: clothing_pattern
+    name: 格纹
+    prompts: ["plaid pattern clothing", "checkered clothing"]
+  - id: lace
+    category: clothing_pattern
+    name: 蕾丝
+    prompts: ["lace clothing", "lace fabric outfit"]
+  - id: floral_pattern
+    category: clothing_pattern
+    name: 花朵图案
+    prompts: ["floral pattern clothing", "flower print dress"]
+  - id: polka_dot
+    category: clothing_pattern
+    name: 波点
+    prompts: ["polka dot pattern", "polka dot clothing"]
+  - id: striped_pattern
+    category: clothing_pattern
+    name: 条纹
+    prompts: ["striped clothing", "stripe pattern outfit"]
+  - id: transparent_fabric
+    category: clothing_pattern
+    name: 透视/薄纱
+    prompts: ["transparent fabric", "sheer fabric clothing"]
+  - id: leather_outfit
+    category: clothing_pattern
+    name: 皮革服装
+    prompts: ["leather outfit", "black leather clothing"]
+  - id: satin_fabric
+    category: clothing_pattern
+    name: 缎面材质
+    prompts: ["satin fabric outfit", "shiny silk dress"]
+
+  # Scene
+  - id: studio
+    category: scene
+    name: 摄影棚
+    prompts: ["photo studio scene", "studio product photography"]
+  - id: bedroom
+    category: scene
+    name: 卧室
+    prompts: ["bedroom scene", "person on a bed in a bedroom"]
+  - id: living_room
+    category: scene
+    name: 客厅
+    prompts: ["living room scene", "sofa in a living room"]
+  - id: office
+    category: scene
+    name: 办公室
+    prompts: ["office scene", "workplace office photo"]
+  - id: factory
+    category: scene
+    name: 工厂/仓库
+    prompts: ["factory warehouse scene", "warehouse product photo"]
+  - id: outdoor
+    category: scene
+    name: 户外
+    prompts: ["outdoor scene", "outside photo"]
+  - id: white_background
+    category: scene
+    name: 白底图
+    prompts: ["white background product photo", "plain white background"]
+  - id: indoor
+    category: scene
+    name: 室内
+    prompts: ["indoor scene", "indoor photo"]
+  - id: bathroom
+    category: scene
+    name: 浴室
+    prompts: ["bathroom scene", "bathtub bathroom photo"]
+  - id: kitchen
+    category: scene
+    name: 厨房
+    prompts: ["kitchen scene", "standing in a kitchen"]
+  - id: curtain
+    category: scene
+    name: 窗帘背景
+    prompts: ["curtain background", "standing near curtains"]
+  - id: wooden_floor
+    category: scene
+    name: 木地板
+    prompts: ["wooden floor", "wood floor scene"]
+  - id: mirror_scene
+    category: scene
+    name: 镜子场景
+    prompts: ["mirror scene", "standing near a mirror"]
+
+  # Objects / props
+  - id: sofa
+    category: object
+    name: 沙发
+    prompts: ["sofa", "couch"]
+  - id: bed
+    category: object
+    name: 床
+    prompts: ["bed", "bedroom bed"]
+  - id: chair
+    category: object
+    name: 椅子
+    prompts: ["chair", "sitting on a chair"]
+  - id: table
+    category: object
+    name: 桌子
+    prompts: ["table", "desk in a room"]
+  - id: box
+    category: object
+    name: 纸箱/包装箱
+    prompts: ["cardboard box", "shipping box"]
+  - id: phone
+    category: object
+    name: 手机
+    prompts: ["holding a phone", "mobile phone in hand"]
+  - id: cup
+    category: object
+    name: 杯子
+    prompts: ["holding a cup", "cup in hand"]
+  - id: flower
+    category: object
+    name: 花
+    prompts: ["holding flowers", "flowers in the scene"]
+  - id: mirror
+    category: object
+    name: 镜子
+    prompts: ["mirror", "standing near a mirror"]
+  - id: handbag
+    category: object
+    name: 手提包
+    prompts: ["handbag", "holding a handbag"]
+  - id: book
+    category: object
+    name: 书
+    prompts: ["holding a book", "book in hand"]
+  - id: pillow
+    category: object
+    name: 枕头
+    prompts: ["pillow", "bed pillow"]
+  - id: blanket
+    category: object
+    name: 毛毯/被子
+    prompts: ["blanket", "bed blanket"]
+  - id: wig
+    category: accessory
+    name: 假发
+    prompts: ["wig", "wearing a wig"]
+  - id: necklace
+    category: accessory
+    name: 项链
+    prompts: ["wearing a necklace", "necklace accessory"]
+  - id: bracelet
+    category: accessory
+    name: 手链
+    prompts: ["wearing a bracelet", "bracelet accessory"]
+  - id: earrings
+    category: accessory
+    name: 耳饰
+    prompts: ["wearing earrings", "earrings accessory"]
+  - id: glasses
+    category: accessory
+    name: 眼镜
+    prompts: ["wearing glasses", "eyeglasses"]
+  - id: choker
+    category: accessory
+    name: 颈圈
+    prompts: ["wearing a choker", "black choker necklace"]
+  - id: headband
+    category: accessory
+    name: 发箍
+    prompts: ["wearing a headband", "hair headband"]
+  - id: hat
+    category: accessory
+    name: 帽子
+    prompts: ["wearing a hat", "fashion hat"]
+  - id: gloves
+    category: accessory
+    name: 手套
+    prompts: ["wearing gloves", "gloves accessory"]
+  - id: bow
+    category: symbol
+    name: 蝴蝶结
+    prompts: ["bow accessory", "hair bow"]
+  - id: ribbon
+    category: symbol
+    name: 丝带
+    prompts: ["ribbon accessory", "ribbon decoration"]
+  - id: cat_ears
+    category: symbol
+    name: 猫耳
+    prompts: ["cat ears headband", "cat ear cosplay"]
+  - id: bunny_ears
+    category: symbol
+    name: 兔耳
+    prompts: ["bunny ears headband", "rabbit ears costume"]
+  - id: tattoo
+    category: symbol
+    name: 纹身
+    prompts: ["tattoo on skin", "body tattoo"]
+  - id: heart_symbol
+    category: symbol
+    name: 爱心元素
+    prompts: ["heart symbol", "heart shaped decoration"]
+
+  # Framing / composition
+  - id: full_body
+    category: framing
+    name: 全身图
+    prompts: ["full body photo", "full length portrait"]
+  - id: upper_body
+    category: framing
+    name: 半身图
+    prompts: ["upper body photo", "half body portrait"]
+  - id: close_up_face
+    category: framing
+    name: 面部特写
+    prompts: ["close up face portrait", "face close-up photo"]
+  - id: detail_closeup
+    category: framing
+    name: 细节特写
+    prompts: ["detail close-up product photo", "close-up product detail"]
+  - id: back_view
+    category: framing
+    name: 背面图
+    prompts: ["back view photo", "view from behind"]
+  - id: side_view
+    category: framing
+    name: 侧面图
+    prompts: ["side view photo", "profile side view"]
+  - id: front_view
+    category: framing
+    name: 正面图
+    prompts: ["front view photo", "facing camera front view"]
+  - id: low_angle
+    category: framing
+    name: 低角度
+    prompts: ["low angle photo", "shot from below"]
+  - id: selfie_style
+    category: framing
+    name: 自拍风格
+    prompts: ["selfie style photo", "phone selfie photo"]
+
+  # Pose
+  - id: standing_pose
+    category: pose
+    name: 站姿
+    prompts: ["standing pose", "standing full body portrait"]
+  - id: sitting_pose
+    category: pose
+    name: 坐姿
+    prompts: ["sitting pose", "sitting on a chair"]
+  - id: lying_pose
+    category: pose
+    name: 躺姿
+    prompts: ["lying down pose", "lying on a bed"]
+  - id: kneeling_pose
+    category: pose
+    name: 跪姿
+    prompts: ["kneeling pose", "kneeling on the floor"]
+  - id: leaning_pose
+    category: pose
+    name: 倚靠
+    prompts: ["leaning pose", "leaning against a wall"]
+  - id: hand_on_waist
+    category: pose
+    name: 手扶腰
+    prompts: ["hand on waist pose", "posing with hand on waist"]
+  - id: looking_at_camera
+    category: pose
+    name: 看向镜头
+    prompts: ["looking at the camera", "facing camera portrait"]
+  - id: looking_away
+    category: pose
+    name: 看向别处
+    prompts: ["looking away", "not looking at camera"]
+  - id: arms_crossed
+    category: pose
+    name: 双臂交叉
+    prompts: ["arms crossed pose", "crossed arms"]
+  - id: hand_near_face
+    category: pose
+    name: 手靠近脸
+    prompts: ["hand near face", "touching face pose"]
+
+  # Style / cosplay
+  - id: cosplay
+    category: style
+    name: Cosplay
+    prompts: ["cosplay outfit", "character cosplay photo"]
+  - id: anime_style
+    category: style
+    name: 动漫风
+    prompts: ["anime style character", "anime inspired outfit"]
+  - id: gothic_style
+    category: style
+    name: 哥特风
+    prompts: ["gothic style outfit", "gothic lolita fashion"]
+  - id: lolita_style
+    category: style
+    name: 洛丽塔风
+    prompts: ["lolita fashion dress", "sweet lolita outfit"]
+  - id: princess_style
+    category: style
+    name: 公主风
+    prompts: ["princess dress", "princess style outfit"]
+  - id: wedding_style
+    category: style
+    name: 婚纱风
+    prompts: ["wedding dress", "bridal style outfit"]
+  - id: christmas_style
+    category: style
+    name: 圣诞元素
+    prompts: ["christmas outfit", "christmas costume"]
+  - id: casual_style
+    category: style
+    name: 日常休闲
+    prompts: ["casual outfit", "everyday casual fashion"]
+  - id: sexy_style
+    category: style
+    name: 性感风格
+    prompts: ["sexy outfit", "glamour fashion photo"]
+  - id: sweet_style
+    category: style
+    name: 甜美风格
+    prompts: ["sweet cute outfit", "cute feminine style"]
+  - id: maid_outfit
+    category: cosplay
+    name: 女仆装
+    prompts: ["maid outfit", "french maid cosplay"]
+  - id: school_uniform
+    category: cosplay
+    name: 校服
+    prompts: ["school uniform", "student uniform cosplay"]
+  - id: nurse_outfit
+    category: cosplay
+    name: 护士装
+    prompts: ["nurse outfit", "nurse cosplay"]
+  - id: bunny_girl
+    category: cosplay
+    name: 兔女郎
+    prompts: ["bunny girl outfit", "bunny girl cosplay"]
+  - id: wedding_dress
+    category: cosplay
+    name: 婚纱
+    prompts: ["wedding dress", "bridal gown"]
+
+  # Usage / quality
+  - id: product_main_image
+    category: usage
+    name: 产品主图
+    prompts: ["main product image", "ecommerce product main photo"]
+  - id: product_detail_image
+    category: usage
+    name: 产品细节图
+    prompts: ["product detail image", "detail product photo"]
+  - id: promo_material
+    category: usage
+    name: 推广素材
+    prompts: ["promotional material", "advertising product image"]
+  - id: shipment_photo
+    category: usage
+    name: 出货实拍
+    prompts: ["real shipment photo", "packed product shipment photo"]
+  - id: behind_the_scenes
+    category: usage
+    name: 幕后/现场
+    prompts: ["behind the scenes photo", "production scene photo"]
+  - id: watermark
+    category: quality
+    name: 有水印
+    prompts: ["watermark on image", "logo watermark photo"]
+  - id: no_watermark
+    category: quality
+    name: 无水印原图
+    prompts: ["clean image without watermark", "original photo no watermark"]
+  - id: collage
+    category: quality
+    name: 拼图/长图
+    prompts: ["photo collage", "multiple images in one collage"]
+  - id: text_overlay
+    category: quality
+    name: 带文字
+    prompts: ["text overlay on image", "image with text"]
+  - id: low_quality
+    category: quality
+    name: 低清/模糊
+    prompts: ["blurry low quality photo", "low resolution image"]
+  - id: high_quality
+    category: quality
+    name: 高清精修
+    prompts: ["high quality retouched product photo", "sharp professional photo"]
+  - id: defect_photo
+    category: quality
+    name: 瑕疵照片
+    prompts: ["defective product photo", "damaged or flawed product"]

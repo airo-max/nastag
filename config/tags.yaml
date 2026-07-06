@@ -1,0 +1,51 @@
+tags:
+  - id: silicone
+    name: 硅胶
+    prompts:
+      - silicone doll product photo
+      - silicone material
+  - id: tpe
+    name: TPE
+    prompts:
+      - tpe doll product photo
+      - soft tpe material
+  - id: torso
+    name: Torso
+    prompts:
+      - torso product photo
+      - doll torso
+  - id: defect
+    name: 瑕疵品
+    prompts:
+      - defective product photo
+      - damaged or flawed product
+  - id: original_no_watermark
+    name: 无水印原图
+    prompts:
+      - clean original product image without watermark
+      - original product photography
+  - id: promo
+    name: 推广素材
+    prompts:
+      - promotional marketing material
+      - advertisement product image
+  - id: office
+    name: 办公室素材
+    prompts:
+      - office photo material
+      - workplace photo
+  - id: factory_scene
+    name: 工厂/摄影现场
+    prompts:
+      - behind the scenes photography studio
+      - factory or production scene
+  - id: shipment
+    name: 出货实拍
+    prompts:
+      - shipment real photo
+      - packed product ready to ship
+  - id: product_package
+    name: 产品图包
+    prompts:
+      - product image package
+      - ecommerce product photos
